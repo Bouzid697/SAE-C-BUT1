@@ -1,0 +1,160 @@
+# depslib dependency file v1.0
+1735173897 source:c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\annuaire.c
+	<stdio.h>
+	<string.h>
+	"annuaire.h"
+
+1735172106 c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\annuaire.h
+	"client.h"
+
+1735157730 c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\client.h
+
+1735173217 source:c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\fichier.c
+	<stdio.h>
+	<string.h>
+	"fichier.h"
+
+1735154531 c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\fichier.h
+	"annuaire.h"
+
+1735172020 source:c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\main.c
+	<stdio.h>
+	"client.h"
+	"annuaire.h"
+	"fichier.h"
+
+1735173217 source:c:\users\pyroz\desktop\td21\sae_dev_groupe7_g2s1a\client.c
+	<stdio.h>
+	<string.h>
+	"client.h"
+
+1736426987 source:c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\annuaire.c
+	<stdio.h>
+	<string.h>
+	"annuaire.h"
+
+1736373340 c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\annuaire.h
+	"client.h"
+
+1736335237 c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\client.h
+
+1736427336 source:c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\client.c
+	<stdio.h>
+	<string.h>
+	"client.h"
+	"annuaire.h"
+
+1736373316 source:c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\fichier.c
+	<stdio.h>
+	<string.h>
+	"fichier.h"
+	<stdio.h>
+	<string.h>
+	"client.h"
+
+1735248825 c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\fichier.h
+	"annuaire.h"
+
+1736386424 source:c:\users\pyroz\desktop\devsolo\sae_dev_groupe7_g2s1a\main.c
+	<stdio.h>
+	"client.h"
+	"annuaire.h"
+	"fichier.h"
+	<locale.h>
+
+1736460564 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\annuaire.c
+	<stdio.h>
+	<string.h>
+	"annuaire.h"
+
+1736460564 c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\annuaire.h
+	"client.h"
+
+1736335237 c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\client.h
+
+1736434326 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\client.c
+	<stdio.h>
+	<string.h>
+	"client.h"
+	"annuaire.h"
+
+1736437167 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\fichier.c
+	<stdio.h>
+	<string.h>
+	"fichier.h"
+	"client.h"
+
+1735248825 c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\fichier.h
+	"annuaire.h"
+
+1736435006 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\sae_dev_groupe7_g2s1a\main.c
+	<stdio.h>
+	"client.h"
+	"annuaire.h"
+	"fichier.h"
+	<locale.h>
+
+1736523395 source:c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\client.c
+	<stdio.h>
+	<string.h>
+	"client.h"
+	"annuaire.h"
+
+1736335237 c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\client.h
+
+1736460564 c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\annuaire.h
+	"client.h"
+
+1736523144 source:c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\fichier.c
+	<stdio.h>
+	<string.h>
+	"fichier.h"
+	"client.h"
+
+1735248825 c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\fichier.h
+	"annuaire.h"
+
+1736435006 source:c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\main.c
+	<stdio.h>
+	"client.h"
+	"annuaire.h"
+	"fichier.h"
+	<locale.h>
+
+1736522908 source:c:\users\pyroz\desktop\sae dev complexité\sae_dev_groupe7_g2s1a\annuaire.c
+	<stdio.h>
+	<string.h>
+	"annuaire.h"
+
+1736599078 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\annuaire.c
+	<stdio.h>
+	<string.h>
+	"annuaire.h"
+
+1736602712 c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\annuaire.h
+	"client.h"
+
+1736335237 c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\client.h
+
+1736523395 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\client.c
+	<stdio.h>
+	<string.h>
+	"client.h"
+	"annuaire.h"
+
+1736523144 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\fichier.c
+	<stdio.h>
+	<string.h>
+	"fichier.h"
+	"client.h"
+
+1735248825 c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\fichier.h
+	"annuaire.h"
+
+1736523501 source:c:\users\pyroz\desktop\sae dev\sae-s1.01-et-s1.02_manesse_zobri\src\versioncomplexité_sae_dev_groupe7_g2s1a\main.c
+	<stdio.h>
+	"client.h"
+	"annuaire.h"
+	"fichier.h"
+	<locale.h>
+
